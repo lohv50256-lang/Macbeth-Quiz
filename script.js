@@ -151,7 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
         showQuestion(questions[questionIndex]);
     }
 
-    startBtn.addEventListener('click', startGame () => {
+    startBtn.addEventListener('click', 'startGame' () => {
         gtag('event', 'click_strt_btn');
         console.log('Data is transferred');
     });
